@@ -1,0 +1,17 @@
+- project:
+    check:
+      jobs:
+        - demo-test-job
+    gate:
+      jobs:
+        - noop
+
+- job:
+    name: demo-test-job
+    parent: base
+    description: Demo Zuul job
+    run: playbooks/test.yaml
+    nodeset:
+      nodes:
+        - name: test-node
+          label: ubuntu-jammy

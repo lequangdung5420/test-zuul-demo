@@ -1,0 +1,5 @@
+- hosts: all
+  tasks:
+    - name: Test Zuul
+      debug:
+        msg: "Zuul is working! 🎉"
